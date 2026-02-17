@@ -10,9 +10,15 @@ This lab is adapted from by  Dr. Sarah Roscoe.
 
 1. Clone this lab from Github. Use this link: <https://github.com/rubabahasan/CS222SP26-Lab02.git> Refer to Lab 1 if you need a refresher for how to do so. REMEMBER: when importing, name your folder `firstnameLI-CS222SP26-Lab02`
 
-## Beginning.java  (10 points)
+# Score
 
-2. [Explanation](#for-each-loopsenhanced-for-loops) [Hints](#explaining-code) Open `Beginning.java`. Look at the `findNumberInArray()` method. In the comment space provided, write out in plain words what the loop is doing. **(1 point)**
+Beginning: 10 points
+Middle: 20 points
+End: 30 points
+
+## Beginning.java  
+
+2. [Explanation](#for-each-loops-enhanced-for-loops) [Hints](#explaining-code) Open `Beginning.java`. Look at the `findNumberInArray()` method. In the comment space provided, write out in plain words what the loop is doing. **(1 point)**
 
 <!--- 3. [Hints](#getting-even-numbers) Implement `getEvenNumbers()`, which is a `static` method, and returns `int[]`. Using a for-each loop and the modulo `%` operator, implement the method so it returns an array full of even numbers, 0 through 10. --->
 
@@ -22,7 +28,7 @@ This lab is adapted from by  Dr. Sarah Roscoe.
 
 5. Run `BeginningTests.java` and ensure all test cases pass. **(3*3 points)**
 
-## Middle.java (20 points)
+## Middle.java 
 
 6. [Explanation](#array-re-allocation) Open `Middle.java`. Look at the method `splitToLetters()`. Its parameters are two Strings, `a` and `b`. We want to put the letters of both strings into the same array, but when we run it, it throws an exception. Why is that? Write your answer in comments in the `splitToLetters()` method. **(6 points)**
 
@@ -32,7 +38,7 @@ This lab is adapted from by  Dr. Sarah Roscoe.
 
 9. Run `MiddleTests.java` and ensure all test cases pass. **(7*2 points)**
 
-## End.java (30 points)
+## End.java 
 
 10. [Explanation](#sebald-code) [Hints](#sebald-code-hints) Open `End.java`. Read up on Sebald code, then implement `decode()` to return the original message String from the coded one.
 
@@ -46,7 +52,7 @@ This lab is adapted from by  Dr. Sarah Roscoe.
 
 ## Beginning
 
-### For-Each Loops/Enhanced For Loops
+### For-Each Loops Enhanced For Loops
 
 For-each loops (also called *enhanced* for loops) are a different kind of loop than what we talked about in the last lab. Whereas standard for loops have *initialization*, *condition*, and *update* steps, for-each loops are designed to *iterate* (go through) through a collection, and do not require specification of those components.
 
@@ -91,7 +97,7 @@ It's the same sort of process. We just have to write it differently in Java.
 
 Next, you'll practice explaining your code, and writing a for-each loop of your own.
 
-[Go back to the instructions](#beginningjava)
+[Go back to the instructions](#beginning-java)
 
 ### Explaining Code
 
@@ -122,9 +128,9 @@ Single-line comments may be triggered for a selected line or group of selected l
 
 *Javadoc comments* are a special kind of comment that can display information about your code. It helps to create *documentation*, which tells others not only what your code does generally, but you can also make it say specifically what each element of your code is doing. If you go to the Java documentation, most pages you'll see online were created using detailed Javadoc comments. It's a good habit to get into using this, especially once you start writing more advanced programs. Javadoc comments can also be viewed in your IDE if you hover over a type name (starts with a Capital letter) or method.
 
-To solve Problem 2, go back to the [explanation of enhanced for loops](#for-each-loopsenhanced-for-loops) and see what I wrote to explain the summing method. Write what the method `findNumberInArray()` is doing in regular words. It won't be the same as what I wrote, but it will start with "For each..." Ask the instructor or a tutor if you need help.
+To solve Problem 2, go back to the [explanation of enhanced for loops](#for-each-loops-enhanced-for-loops) and see what I wrote to explain the summing method. Write what the method `findNumberInArray()` is doing in regular words. It won't be the same as what I wrote, but it will start with "For each..." Ask the instructor or a tutor if you need help.
 
-[Go back to the instructions](#beginningjava)
+[Go back to the instructions](#beginning-java)
 
 ### Getting Even Numbers
 
@@ -132,7 +138,7 @@ The modulo operator `%` returns the *remainder* of any division. `a % b` is read
 
 You can use this operator to easily figure out if a number is divisible by another. To find out, for example, that a number is even (divisible by 2), you can type `a % 2`.
 
-[Go back to the instructions](#beginningjava)
+[Go back to the instructions](#beginning-java)
 
 ### Arrays
 
@@ -186,7 +192,7 @@ Arrays are only as big as we tell them to be. When we initialize an array, like 
 
 If we need more space, we need to make a whole new array with a bigger size. That can be done by a process to allocate additional space.
 
-[Go back to the instructions](#middlejava)
+[Go back to the instructions](#middle-java)
 
 ##### Re-allocation Hints
 
@@ -197,7 +203,7 @@ Your job in `reallocate()` is to return a new array with an increase in size fro
 3. At each point in the for loop, assign your new array (I'll call it `c2`, but you could name it anything) value by saying `c2 = c[i]`.
 4. Once you've gone through `c`, return the new array.
 
-[Go back to the instructions](#middlejava)
+[Go back to the instructions](#middle-java)
 
 ##### Copying Characters Over
 
@@ -208,7 +214,7 @@ When we are copying the things in `b`'s charArray to `result`, keep in mind that
 
 How to do both of these at once? One possibility is to start counting `i` at 0, then just insert the items of `b`'s char array to `a.length() + i`. 
 
-[Go back to the instructions](#middlejava)
+[Go back to the instructions](#middle-java)
 
 ### Strings
 
@@ -273,9 +279,9 @@ ab += "123";
 // now ab is "AaBb123"
 ```
 
-[Go back to the Beginning instructions](#beginningjava)
+[Go back to the Beginning instructions](#beginning-java)
 
-[Go back to the Middle instructions](#middlejava)
+[Go back to the Middle instructions](#middle-java)
 
 ### Sebald Code
 
@@ -286,7 +292,7 @@ In the book series *A Series of Unfortunate Events*, there is a code that is cha
 - There are 10 ignorable words between each message word.
 - The message ends when a bell is rung again.
 
-[Go back to the instructions](#endjava)
+[Go back to the instructions](#end-java)
 
 ### Sebald Code Hints
 
@@ -302,4 +308,4 @@ Take the following steps to complete `End.java` and decode the message:
 8. Every 11th word after the bell has been rung, save the current word to the secret message.
 9. Return the secret message.
 
-[Go back to the instructions](#endjava)
+[Go back to the instructions](#end-java)

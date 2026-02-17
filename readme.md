@@ -12,8 +12,8 @@ This lab is adapted from by  Dr. Sarah Roscoe.
 
 # Score
 
-Beginning: 10 points
-Middle: 20 points
+Beginning: 10 points,
+Middle: 20 points,
 End: 30 points
 
 ## Beginning.java  
